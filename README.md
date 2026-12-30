@@ -4,7 +4,10 @@
 
 A browser extension that extracts structured content from any webpage and exports it in multiple formats. Built for developers, researchers, and data collectors who need clean, structured page data without writing custom scraping scripts.
 
-Supports **Chrome** and **Firefox**.
+## Install the extension
+
+- **Chrome** · [Install from the Chrome Web Store](https://chromewebstore.google.com/detail/web-content-scraper/ofmcajidflodelalcgmilmpbhbkglfjn)
+- **Firefox** · [Install from Firefox Add-ons](https://addons.mozilla.org/en-CA/firefox/addon/web-content-scraper/)
 
 ---
 
@@ -89,7 +92,7 @@ app/
 
 ---
 
-## ⚙️ Setup
+## ⚙️ Development setup
 
 ### Requirements
 
